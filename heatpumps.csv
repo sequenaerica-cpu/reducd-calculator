@@ -1,0 +1,3 @@
+id,brand,model,capacity,type,mode,airflow_m3h,static_pressure_pa,lw_63,lw_125,lw_250,lw_500,lw_1k,lw_2k,lw_4k,lw_8k,source,date_added,notes
+hisense-avwt-136fkfsha,Hisense,AVWT-136FKFSHA,14HP,VRF,heating,13200,,91.8,84.3,81.4,80.4,78.6,74.0,68.3,63.3,"Peutz, rapport GA 19415-1-RA, concept 14 juli 2026",2026-12-04,"Per unit = cluster of 2 minus 3 dB; heating spectrum derived from measured cooling mode"
+mitsubishi-pury-m300ynw-a1,Mitsubishi Electric,PURY-M300YNW-A1,12HP,VRF heat recovery,heating,14400,80,94.1,89.6,88.1,85.1,80.1,76.1,71.6,67.6,"Mitsubishi databook MEES18K068 p. 1-135 (Lp at 1 m + 19.6 dB to LwA 86.5)",2026-12-10,"A1 data (customer asked A2). Standard ESP 0 Pa; 80 Pa needs ESP option"
